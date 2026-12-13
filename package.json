@@ -37,7 +37,7 @@
     "lint-staged": "17.6.3",
     "playwright": "1.65.2",
     "tsup": "9.0.0",
-    "turbo": "2.11.13",
+    "turbo": "2.11.14",
     "typescript": "6.0.3"
   }
 }
