@@ -258,11 +258,11 @@ importers:
   apps/example-next-conform:
     dependencies:
       '@conform-to/react':
-        specifier: 1.21.3
-        version: 1.21.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        specifier: 1.21.4
+        version: 1.21.4(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@conform-to/zod':
-        specifier: 1.21.3
-        version: 1.21.3(zod@4.6.7)
+        specifier: 1.21.4
+        version: 1.21.4(zod@4.6.7)
       '@location-state/conform':
         specifier: workspace:*
         version: link:../../packages/location-state-conform
@@ -383,8 +383,8 @@ importers:
         version: 1.6.0(typescript@6.0.3)
     devDependencies:
       '@conform-to/react':
-        specifier: 1.21.3
-        version: 1.21.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        specifier: 1.21.4
+        version: 1.21.4(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@location-state/core':
         specifier: workspace:*
         version: link:../location-state-core
@@ -657,17 +657,17 @@ packages:
     resolution: {integrity: sha512-tEj8X2No2A1c9NDnZECxiiJ8TP3vmFlN9tLlLeSaMqVW4tUmVG2R4qpv/eP4zymWxnymYLkLcIYVV0VcWj3RCQ==}
     engines: {node: '>= 20.12.0'}
 
-  '@conform-to/dom@1.21.3':
-    resolution: {integrity: sha512-gaFYBWPCLwIJASd+VQWtcLfJnhn3Fo0/U8NS0LAMvUHuWU6UZ354MqYNUgvkaMtEfPfqSai6p4txdDp9JelDww==}
+  '@conform-to/dom@1.21.4':
+    resolution: {integrity: sha512-PuahPkUmr1LaQu5Rsuls8xtmiWujz6bVERvRbFW1ILVq8Pg0ub5ubBqNSQGS7FOFbhvB3vqdHeMwbLcocAiwEg==}
 
-  '@conform-to/react@1.21.3':
-    resolution: {integrity: sha512-HvpdcfIGAzvRzff2dBdJT2utn6jzLKHYzTQ+0jQAdQ2emQkzNw4U1g/50xkaRX/cFuCrh1MokL/8TX7JW7AtAQ==}
+  '@conform-to/react@1.21.4':
+    resolution: {integrity: sha512-T0mwZceg7hIpx+kSlPscF6834W6uOIdv5CUmDh3EbrfKvUJuC/DwBUA4N5nh6BjehHXvRIq0au9JDRR+I30Ogw==}
     peerDependencies:
       react: '>=18'
       react-dom: '>=18'
 
-  '@conform-to/zod@1.21.3':
-    resolution: {integrity: sha512-IbFw4iMywJ7fWfZ1MIDEMlUfFa9ZkZhG8hL2K6zcx1eM6SPhwWAmmsFi478POShOLDj72A0qQ9nLCz+2qAEF5A==}
+  '@conform-to/zod@1.21.4':
+    resolution: {integrity: sha512-0O4uQ19WsaH6BcfhE+n92xPrMwWoXuO1fpQS4OyoCP7wUGQaYnIt4BDG8oMwMmLhMKHrMmIHJ9mkI/BnYIk93g==}
     peerDependencies:
       zod: ^3.21.0 || ^4.0.0
 
@@ -2612,17 +2612,17 @@ snapshots:
       fast-wrap-ansi: 0.2.2
       sisteransi: 2.0.1
 
-  '@conform-to/dom@1.21.3': {}
+  '@conform-to/dom@1.21.4': {}
 
-  '@conform-to/react@1.21.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@conform-to/react@1.21.4(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
-      '@conform-to/dom': 1.21.3
+      '@conform-to/dom': 1.21.4
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
 
-  '@conform-to/zod@1.21.3(zod@4.6.7)':
+  '@conform-to/zod@1.21.4(zod@4.6.7)':
     dependencies:
-      '@conform-to/dom': 1.21.3
+      '@conform-to/dom': 1.21.4
       zod: 4.6.7
 
   '@emnapi/core@1.10.0':
