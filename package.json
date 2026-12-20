@@ -28,7 +28,7 @@
   },
   "devDependencies": {
     "@biomejs/biome": "2.5.3",
-    "@changesets/cli": "3.1.0",
+    "@changesets/cli": "3.2.0",
     "@playwright/test": "1.65.2",
     "@types/node": "26.6.12",
     "@vitejs/plugin-react": "6.3.1",
