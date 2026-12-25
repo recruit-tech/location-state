@@ -27,7 +27,7 @@
     "*.{js,jsx,ts,tsx,css,json,cjs,mjs}": "biome check --write"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.5.3",
+    "@biomejs/biome": "2.6.11",
     "@changesets/cli": "3.2.0",
     "@playwright/test": "1.66.0",
     "@types/node": "26.6.12",
