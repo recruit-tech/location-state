@@ -198,8 +198,8 @@ importers:
         specifier: 26.6.12
         version: 26.6.12
       '@vitejs/plugin-react':
-        specifier: 6.3.1
-        version: 6.3.1(vite@8.0.16(@types/node@26.6.12)(esbuild@0.28.2)(yaml@2.9.1))
+        specifier: 6.4.0
+        version: 6.4.0(vite@8.0.16(@types/node@26.6.12)(esbuild@0.28.2)(yaml@2.9.1))
       husky:
         specifier: 9.1.7
         version: 9.1.7
@@ -468,8 +468,8 @@ importers:
         specifier: 19.3.4
         version: 19.3.4
       '@vitejs/plugin-react':
-        specifier: 6.3.1
-        version: 6.3.1(vite@8.0.16(@types/node@26.6.12)(esbuild@0.28.2)(yaml@2.9.1))
+        specifier: 6.4.0
+        version: 6.4.0(vite@8.0.16(@types/node@26.6.12)(esbuild@0.28.2)(yaml@2.9.1))
       navigation-api-types:
         specifier: 0.6.1
         version: 0.6.1
@@ -1551,13 +1551,13 @@ packages:
     resolution: {integrity: sha512-HVyk8nj2m+jcFRNazzqyVKiZezyhDKrGUA3jlEcg/nZ6Ms+qHwocba1Y/AaVaznJTAM9xpdFSh+ptbNrhOGvZA==}
     deprecated: This is a stub types definition. uuid provides its own type definitions, so you do not need this installed.
 
-  '@vitejs/plugin-react@6.3.1':
-    resolution: {integrity: sha512-kYc/mQZ8hnpFXNJXdrbm6kUbLya+V+Q5o3V2j06tR+4lVSyY9Pgx0eBw+eYTVseNUiMY2hr/3PM/EHVOYNKuHw==}
+  '@vitejs/plugin-react@6.4.0':
+    resolution: {integrity: sha512-U2On1kEbvl6L9okr8m5FMTwYmw/FWRStnoiDDJ0LrQFX7MlwliwaauD8xlBwCRGc+GcqqNdymcKd0fdDpAnbfw==}
     engines: {node: ^20.19.0 || >=22.12.0}
     peerDependencies:
       '@rolldown/plugin-babel': ^0.1.7 || ^0.2.0 || ^0.3.0
       babel-plugin-react-compiler: ^1.0.0
-      oxc-transform-react: '>=0.152.0 <0.157.0'
+      oxc-transform-react: '>=0.152.0 <0.165.0'
       vite: ^8.0.0
     peerDependenciesMeta:
       '@rolldown/plugin-babel':
@@ -3173,7 +3173,7 @@ snapshots:
     dependencies:
       uuid: 14.0.3
 
-  '@vitejs/plugin-react@6.3.1(vite@8.0.16(@types/node@26.6.12)(esbuild@0.28.2)(yaml@2.9.1))':
+  '@vitejs/plugin-react@6.4.0(vite@8.0.16(@types/node@26.6.12)(esbuild@0.28.2)(yaml@2.9.1))':
     dependencies:
       '@rolldown/pluginutils': 1.1.2
       vite: 8.0.16(@types/node@26.6.12)(esbuild@0.28.2)(yaml@2.9.1)

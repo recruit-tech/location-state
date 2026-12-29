@@ -31,7 +31,7 @@
     "@changesets/cli": "3.2.0",
     "@playwright/test": "1.66.1",
     "@types/node": "26.6.12",
-    "@vitejs/plugin-react": "6.3.1",
+    "@vitejs/plugin-react": "6.4.0",
     "husky": "9.1.7",
     "jsdom": "31.3.0",
     "lint-staged": "17.7.1",
