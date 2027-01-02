@@ -21,7 +21,8 @@
     "check:apply": "biome check . --write --no-errors-on-unmatched",
     "ci-check": "pnpm check && turbo dts typecheck build test",
     "commit-check": "pnpm check && turbo typecheck test",
-    "prepare": "husky install"
+    "prepare": "husky install",
+    "audit:mcp": "npx --yes agent-config-guard@0.1.2 scan .mcp.json --fail-on warning"
   },
   "lint-staged": {
     "*.{js,jsx,ts,tsx,css,json,cjs,mjs}": "biome check --write"
